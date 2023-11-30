@@ -1,3 +1,4 @@
+# Individual Contribution Breakdown
 1. EER Diagram - Daniel Handled EER diagrams, Max reviewed and helped finalize
 2. Normalizing Tables - Wasn't much work to do, since our tables were normalized in our initial conversion to database schema and closely following the recommended steps in the slides
 3. EER to Database schema - Both worked to back and fourth to make this come to a valid state
